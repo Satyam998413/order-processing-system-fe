@@ -1,6 +1,7 @@
 import React from 'react';
 import { Layout } from '../components/Layout';
 import { FileUpload } from '../components/FileUpload';
+import OrdersTable from '../components/OrderTable';
 
 export const DashboardPage = () => {
   return (
@@ -53,6 +54,7 @@ export const DashboardPage = () => {
           </ol>
         </div>
       </div>
+      <OrdersTable/>
     </Layout>
   );
 };
